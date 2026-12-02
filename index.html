@@ -84,7 +84,7 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.24;ba
 <div class="nav"><button class="btn ghost" id="prev" disabled>← Back</button><button class="btn" id="next">Next →</button></div>
 </main>
 <div class="music" id="musicBar"><div class="disc"></div><div class="track"><strong id="trackName">A song for Teena Jjiii</strong><span id="musicStatus">Add your MP3, then open the letter</span></div><label class="upload" style="margin:0;padding:8px 10px">Add MP3<input id="audioInput" type="file" accept="audio/mpeg,audio/mp3,audio/*"></label><button id="play" aria-label="Play or pause">▶</button></div><audio id="audio" loop></audio>
-<audio id="audio" src="for uu.mp3" loop preload="auto"></audio>
+<audio id="audio" src="for%20uu.mp3" loop preload="auto"></audio>
 <script>
 const panels=[...document.querySelectorAll('.panel')];let page=0;const $=id=>document.getElementById(id);function show(n){page=Math.max(0,Math.min(panels.length-1,n));panels.forEach((p,i)=>p.classList.toggle('active',i===page));$('counter').textContent=String(page+1).padStart(2,'0')+' / 07';$('bar').style.width=((page+1)/7*100)+'%';$('prev').disabled=page===0;$('next').classList.toggle('hidden',page===6);window.scrollTo({top:0,behavior:'smooth'})}
 function startMusic(){const a=$('audio');if(a.src){a.play().then(()=>{$('musicBar').classList.add('playing');$('play').textContent='Ⅱ';$('musicStatus').textContent='Now playing'}).catch(()=>{$('musicStatus').textContent='Tap play to start your song'})}}
