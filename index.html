@@ -9,8 +9,8 @@
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.24;background-image:radial-gradient(#fff 0.7px,transparent .8px);background-size:37px 37px;mask-image:linear-gradient(transparent,#000)}
 #hearts{position:fixed;inset:0;overflow:hidden;pointer-events:none}.float{position:absolute;bottom:-40px;color:#f5a9c5;opacity:0;animation:rise linear infinite}@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.5}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
 .wrap{width:min(900px,92vw);min-height:100vh;margin:auto;display:flex;flex-direction:column;justify-content:center;padding:35px 0 60px;position:relative}.top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;margin-bottom:22px}.brand{color:var(--pink)}.progress{height:2px;background:#ffffff20;border-radius:5px;overflow:hidden;margin-bottom:35px}.bar{height:100%;width:14.28%;background:var(--pink);transition:width .45s}
-.panel{display:none;text-align:center;animation:appear .55s ease both}.panel.active{display:block}@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--pink);margin-bottom:20px}h1{font-size:clamp(38px,7vw,72px);font-weight:normal;line-height:1.05;margin:0 auto 20px;max-width:760px}h2{font-size:clamp(30px,5vw,48px);font-weight:normal;margin:0 0 18px}p{font-size:clamp(17px,2.5vw,21px);line-height:1.8;color:#f0dce4;max-width:650px;margin:12px auto}.script{font-style:italic;color:var(--pink)}.ornament{font-size:35px;color:var(--pink);margin:20px}.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:680px;margin:28px auto}.photo{aspect-ratio:3/4;border:1px solid #ffffff30;border-radius:13px;background:linear-gradient(145deg,#48243b,#211725);overflow:hidden;display:flex;align-items:center;justify-content:center;color:#e6b6c9;font:12px Arial,sans-serif;position:relative}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo span{padding:12px}.card{max-width:690px;margin:26px auto;padding:clamp(22px,5vw,42px);background:var(--glass);border:1px solid #ffffff20;border-radius:20px;backdrop-filter:blur(12px);box-shadow:0 20px 80px #0003}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{border:1px solid #f4a9c5a6;background:var(--pink);color:#321827;padding:14px 24px;border-radius:999px;font:600 13px Arial,sans-serif;letter-spacing:.5px;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--cream);border-color:#ffffff55}.btn:disabled{opacity:.35;cursor:not-allowed}.nav{display:flex;justify-content:space-between;gap:12px;margin-top:42px}.nav .btn{min-width:120px}.upload{display:inline-block;margin:8px;padding:10px 13px;border:1px dashed #f4a9c5a0;border-radius:10px;color:#f7c9d9;font:12px Arial,sans-serif;cursor:pointer}.upload input{display:none}.tiny{font:12px Arial,sans-serif;color:#c9aebb;line-height:1.6}.end{font-size:clamp(22px,4vw,34px);line-height:1.6}.hidden{display:none!important}
-@media(max-width:560px){.photo-grid{grid-template-columns:repeat(2,1fr)}.photo:last-child{display:none}.top{font-size:10px}.wrap{padding-top:24px}.nav .btn{min-width:0;padding:12px 18px}}
+.panel{display:none;text-align:center;animation:appear .55s ease both}.panel.active{display:block}@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--pink);margin-bottom:20px}h1{font-size:clamp(38px,7vw,72px);font-weight:normal;line-height:1.05;margin:0 auto 20px;max-width:760px}h2{font-size:clamp(30px,5vw,48px);font-weight:normal;margin:0 0 18px}p{font-size:clamp(17px,2.5vw,21px);line-height:1.8;color:#f0dce4;max-width:650px;margin:12px auto}.script{font-style:italic;color:var(--pink)}.ornament{font-size:35px;color:var(--pink);margin:20px}.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:680px;margin:28px auto}.photo{aspect-ratio:3/4;border:1px solid #ffffff30;border-radius:13px;background:linear-gradient(145deg,#48243b,#211725);overflow:hidden;display:flex;align-items:center;justify-content:center;color:#e6b6c9;font:12px Arial,sans-serif;position:relative}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.card{max-width:690px;margin:26px auto;padding:clamp(22px,5vw,42px);background:var(--glass);border:1px solid #ffffff20;border-radius:20px;backdrop-filter:blur(12px);box-shadow:0 20px 80px #0003}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{border:1px solid #f4a9c5a6;background:var(--pink);color:#321827;padding:14px 24px;border-radius:999px;font:600 13px Arial,sans-serif;letter-spacing:.5px;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--cream);border-color:#ffffff55}.btn:disabled{opacity:.35;cursor:not-allowed}.nav{display:flex;justify-content:space-between;gap:12px;margin-top:42px}.nav .btn{min-width:120px}.end{font-size:clamp(22px,4vw,34px);line-height:1.6}.hidden{display:none!important}
+@media(max-width:560px){.photo-grid{grid-template-columns:repeat(2,1fr)}.top{font-size:10px}.wrap{padding-top:24px}.nav .btn{min-width:0;padding:12px 18px}}
 </style></head>
 <body><div id="hearts"></div><main class="wrap">
 <div class="top"><span class="brand">♡ for you, always</span><span id="counter">01 / 07</span></div><div class="progress"><div class="bar" id="bar"></div></div>
@@ -45,10 +45,13 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.24;ba
 <p>or uss time aapneaapna gren wala top peh rka tha. sch btaaau aapki har cheez spcial hai yrr. bhut sii cheez hai jo dil mai hai, mtlb vo feelings hai prr vo hanthoprr nii aa paa rhi hai 🥲🥲🥲</p>
 </div>
 <div class="photo-grid" id="photos">
-<div class="photo"><span>Our favourite moment</span></div><div class="photo"><span>Your beautiful smile</span></div><div class="photo"><span>A memory I treasure</span></div><div class="photo"><span>Just us</span></div><div class="photo"><span>One more memory</span></div><div class="photo"><span>Always special</span></div>
+<div class="photo"><img src="photo1.jpg.jpeg" alt="Our favourite moment"></div>
+<div class="photo"><img src="photo2.jpg.jpeg" alt="Your beautiful smile"></div>
+<div class="photo"><img src="photo3..jpg.jpeg" alt="A memory I treasure"></div>
+<div class="photo"><img src="photo4.jpg.jpeg" alt="Just us"></div>
+<div class="photo"><img src="photo5.jpg.jpeg" alt="One more memory"></div>
+<div class="photo"><img src="photo6.jpg.jpeg" alt="Always special"></div>
 </div>
-<label class="upload">＋ Add Teena’s photos<input id="photoInput" type="file" accept="image/*" multiple></label>
-<p class="tiny">Choose up to six pictures to add to this memory page.</p>
 </section>
 
 <section class="panel">
@@ -84,7 +87,7 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.24;ba
 <div class="nav"><button class="btn ghost" id="prev" disabled>← Back</button><button class="btn" id="next">Next →</button></div>
 </main>
 
-<audio id="bgMusic" src="foryou.mp3" autoplay loop preload="auto"></audio>
+<audio id="bgMusic" src="song.mp3" autoplay loop preload="auto"></audio>
 
 <script>
 const panels=[...document.querySelectorAll('.panel')];let page=0;const $=id=>document.getElementById(id);
@@ -104,6 +107,5 @@ document.addEventListener('touchstart',playMusic);
 document.addEventListener('keydown',playMusic);
 
 $('begin').onclick=()=>{show(1);playMusic()};$('next').onclick=()=>show(page+1);$('prev').onclick=()=>show(page-1);$('restart').onclick=()=>show(0);
-$('photoInput').onchange=e=>{const files=[...e.target.files].slice(0,6),slots=[...$('photos').children];slots.forEach((slot,i)=>{slot.innerHTML='';if(files[i]){const img=document.createElement('img');img.src=URL.createObjectURL(files[i]);img.alt='Selected memory';slot.appendChild(img)}else slot.textContent='♡'})};
 for(let i=0;i<18;i++){const h=document.createElement('span');h.className='float';h.textContent=['♡','♥','✧'][i%3];h.style.left=Math.random()*100+'%';h.style.animationDuration=(13+Math.random()*15)+'s';h.style.animationDelay=(-Math.random()*24)+'s';h.style.fontSize=(12+Math.random()*17)+'px';$('hearts').appendChild(h)}
 </script></body></html>
